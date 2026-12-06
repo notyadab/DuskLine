@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DuskLine</title>
+<meta name="description" content="DuskLine Collective: artwork and websites. Where creativity takes its own form.">
+<meta property="og:title" content="DuskLine">
+<meta property="og:description" content="Where creativity takes its own form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="p-home">
+<a class="sr" href="#content" onclick="document.getElementById('content').focus()">Skip to content</a>
+<header class="nav">
+ <a class="logo" href="#home">DuskLine</a>
+ <nav aria-label="Main" style="display:flex;gap:1.2rem;flex-wrap:wrap">
+  <a class="l" href="#about">About</a><a class="l" href="#socials">Socials</a><a class="l" href="#shop">Commissions</a>
+ </nav>
+ <button class="ic" id="theme" aria-label="Switch between dark and light theme">Light</button>
+</header>
+<main id="content" tabindex="-1">
+
+<section class="view" id="home" aria-label="Home">
+ <div class="stage" id="stage">
+  <div class="sun" aria-hidden="true"></div><div class="below" aria-hidden="true"></div><div class="horizon" aria-hidden="true"></div>
+  <div class="in">
+   <h1 class="word" aria-label="DuskLine"><span style="--i:0" aria-hidden="true">D</span><span style="--i:1" aria-hidden="true">u</span><span style="--i:2" aria-hidden="true">s</span><span style="--i:3" aria-hidden="true">k</span><span style="--i:4" aria-hidden="true">L</span><span style="--i:5" aria-hidden="true">i</span><span style="--i:6" aria-hidden="true">n</span><span style="--i:7" aria-hidden="true">e</span></h1>
+   <p class="tag" style="margin-inline:auto">Where creativity takes its own form</p>
+   <div class="go"><a class="btn" href="#shop">See commissions</a><a class="btn o" href="#about">About me</a><a class="btn o" href="#socials">Find me</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="about" aria-label="About">
+ <div class="about">
+  <img class="av" src="image/pfp.jpg" alt="image/logo.png" style="object-fit:cover">
+  <div>
+   <h2>Hi, I'm YaDab, the creator of DuskLine.</h2>
+   <p>I started out as a teen with an idea and some creativity. I turned this creativity into a passion for creating unique digital art and web experiences which evolved into its own form: <em>DuskLine</em>.</p>
+   <h3>Skills and tools</h3>
+   <ul class="chips"><li>Digital Art</li><li>Tutoring</li><li>Web Designing</li><li>HTML, CSS & JavaScript</li><li>Your Best Friend</li></ul>
+   <h3 style="margin-top:1.6rem">What I Create</h3>
+   <p class="mute">Custom Artwork, Character Designs, and <strong>small</strong>, fast websites.</p>
+   <a class="btn" href="#shop">Request a commission</a>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="socials" aria-label="Socials">
+ <h2>Where to find me</h2><p class="mute">Pick the place you use most. Discord is the fastest way to reach me.</p>
+ <div class="soc">
+  <a href="#socials" data-ph><span><b>Discord Server</b><br><small>Server chat and commission talk</small></span><span>Join</span></a>
+  <a href="https://www.instagram.com/notyadab/"><span><b>Instagram</b><br><small>Friendly chats</small></span><span>Follow</span></a>
+  <a href="https://www.tiktok.com/@notyadab"><span><b>TikTok</b><br><small>Short videos and updates</small></span><span>Follow</span></a>
+  <a href="mailto:notyadabs@gmail.com"><span><b>Email</b><br><small>For longer briefs</small></span><span>Write</span></a>
+  <a href="https://www.roblox.com/users/5250597234/profile"><span><b>Roblox</b><br><small>For commissions and collabs</small></span><span>Visit</span></a>
+ </div>
+</section>
+
+<section class="view" id="shop" aria-label="Commissions">
+ <h2>Commissions</h2><p class="mute">Two things I make for you. Prices are starting points.</p>
+ <div class="grid">
+  <article class="card"><div class="pv"><img src="image/yadab-toji.png" alt="Custom artwork banner featuring an illustrated anime-style character against a dramatic background" style="width:100%;height:100%;object-fit:cover"></div><div class="bd"><h3>Custom artwork</h3><p>Characters, portraits and scenes in your style.</p><div class="meta"><span>Starting at $15</span><span class="ok">Open</span></div><div class="meta mute"><span>Turnaround: 7 business days</span></div></div></article>
+  <article class="card"><div class="pv"><img src="image/wildflower-crochet.png" alt="Samara's Wildflower Crochet website shown on a soft blue background, with pink wildflowers and a pink yarn ball; the header reads SWC, the heading reads Samara's Wildflower Crochet, and a subtitle reads A little patch of handmade magic. The design feels warm and cheerful." style="width:100%;height:100%;object-fit:cover"></div><div class="bd"><h3>Small websites</h3><p>One-page sites and portfolios, responsive and accessible.</p><div class="meta"><span>Starting at $45</span><span class="ok">Open</span></div><div class="meta mute"><span>Turnaround: 14 business days</span></div></div></article>
+ </div>
+ <h3>How it works</h3>
+ <ol class="steps"><li>Inquire</li><li>Discuss</li><li>Pay a deposit</li><li>Draft</li><li>Delivery</li><li>Review!</li></ol>
+ <p><a class="btn" href="mailto:notyadabs@gmail.com">Request a commission</a></p>
+ <h3 style="margin-top:3rem">Recent work</h3>
+ <div class="gal" id="gal"></div>
+ <h3 style="margin-top:3rem">FAQ</h3>
+ <details><summary>How many revisions do I get?</summary><p>Two rounds of changes are included. More can be added for a small fee.</p></details>
+ <details><summary>How do I pay?</summary><p>I take payments via Cashapp, PayPal, or Robux. A deposit starts the work.</p></details>
+ <details><summary>How long will it take?</summary><p>See the turnaround on each card. Busy periods are marked as “Waitlist.”</p></details>
+ <details><summary>Can I use the work commercially?</summary><p>No. Personal usage is allowed with the cost of crediting me where applicable.</p></details>
+ <details><summary>What don’t you take?</summary><p>NSFW content & things out my level ('m not that good yet!)</p></details>
+</section>
+</main>
+<footer>© DuskLine Collective. Where creativity takes its own form.</footer>
+
+<dialog id="dlg"><h3 id="dt"></h3><img id="di" alt="" hidden style="max-width:100%;border-radius:10px"><p class="mute" id="dp"></p><form method="dialog"><button class="btn o">Close</button></form></dialog>
+<div class="player" id="player" role="group" aria-label="Music player">
+ <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="song">Music</span>
+ <button class="pb" id="pb" aria-label="Play music" aria-pressed="false">▶</button>
+ <button class="pb" id="nx" aria-label="Next song">⏭</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
